@@ -4001,7 +4001,7 @@ REFERENCE           EXE_COD_FEATURE_TEMP_BAN_PLAYER
 LANG_ENGLISH        "Este perfil (&&1) foi banido temporariamente de usar o recurso por uma violação da Política de Segurança & Aplicação. Para mais informações, visite http://support.activision.com/blackops2."
 
 REFERENCE           ZMUI_THEATER_DESC
-LANG_ENGLISH        "Assista a filmes de terror criados pela comunidade ou produza as suas próprias obras-primas do horror B para compartilhar com os demais sobreviventes."
+LANG_ENGLISH        "Sobreviva no clássico teatro alemão, ligue a energia, ative a armadilha elétrica e use o teletransportador para acessar o Pack-a-Punch."
 
 REFERENCE           ZMUI_START_MATCH_MIN_TOTAL_PLAYERS_DESC
 LANG_ENGLISH        "Não foi possível começar o jogo. O mínimo de jogadores é de &&1."
@@ -6927,5 +6927,365 @@ LANG_ENGLISH        "Segure ^3[{+activate}]^7 para converter a Blundergat em uma
 
 REFERENCE           ZM_PRISON_CONVERT_PICKUP
 LANG_ENGLISH        "Segure ^3[{+activate}]^7 para pegar sua arma convertida."
+
+REFERENCE           ZOMBIE_WEAPON_HK416
+LANG_ENGLISH        "Segure ^3[{+activate}]^7 para M27. [Custo: &&1]"
+
+REFERENCE           ZOMBIE_WEAPON_RAYGUN_MARK2
+LANG_ENGLISH        "Segure ^3[{+activate}]^7 para Ray Gun Mark II. [Custo: &&1]"
+
+REFERENCE           ZM_PROTO_WB_SMR
+LANG_ENGLISH        "Segure ^3[{+activate}]^7 para comprar SMR [Custo: 500]"
+
+REFERENCE           ZM_PROTO_WB_EXEC
+LANG_ENGLISH        "Segure ^3[{+activate}]^7 para comprar Executioner [Custo: 1100]"
+
+REFERENCE           ZMUI_PROTOTYPE
+LANG_ENGLISH        "Nacht der Untoten"
+
+REFERENCE           ZMUI_PROTOTYPE_CAPS
+LANG_ENGLISH        "NACHT DER UNTOTEN"
+
+REFERENCE           ZMUI_PROTOTYPE_DESC
+LANG_ENGLISH        "Sobreviva no primeiro mapa de zumbis da história. Sem vantagens, sem Pack-a-Punch, apenas você e a horda em um aeródromo abandonado."
+
+REFERENCE           ZMUI_DESC_MAP_PROTOTYPE
+LANG_ENGLISH        "Onde tudo começou. Quatro fuzileiros navais presos em um aeródromo abandonado enfrentam ondas intermináveis de mortos-vivos."
+
+REFERENCE           ZMUI_PROTOTYPE_LOC
+LANG_ENGLISH        "Aeródromo Abandonado, Polônia"
+
+REFERENCE           ZMUI_PROTOTYPE_LOC_CAPS
+LANG_ENGLISH        "AERÓDROMO ABANDONADO, POLÔNIA"
+
+REFERENCE           ZMUI_CLASSIC_PROTOTYPE
+LANG_ENGLISH        "Nacht der Untoten"
+
+REFERENCE           ZMUI_CLASSIC_PROTOTYPE_CAPS
+LANG_ENGLISH        "NACHT DER UNTOTEN"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_PROTOTYPE
+LANG_ENGLISH        "Nacht der Untoten"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_PROTOTYPE_CAPS
+LANG_ENGLISH        "NACHT DER UNTOTEN"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_PROTOTYPE_LOC_CAPS
+LANG_ENGLISH        "NACHT DER UNTOTEN"
+
+REFERENCE           MPUI_PROTOTYPE
+LANG_ENGLISH        "Nacht der Untoten"
+
+REFERENCE           MPUI_PROTOTYPE_CAPS
+LANG_ENGLISH        "NACHT DER UNTOTEN"
+
+REFERENCE           ZMUI_ASYLUM
+LANG_ENGLISH        "Verrückt"
+
+REFERENCE           ZMUI_ASYLUM_CAPS
+LANG_ENGLISH        "VERRÜCKT"
+
+REFERENCE           ZMUI_ASYLUM_DESC
+LANG_ENGLISH        "Lute nos corredores claustrofóbicos do sanatório Wittenau. Ative a energia para reunir os sobreviventes e acessar as máquinas de vantagens."
+
+REFERENCE           ZMUI_DESC_MAP_ASYLUM
+LANG_ENGLISH        "Um sanatório macabro nos arredores de Berlim. Os sobreviventes começam separados e precisam se reunir enquanto enfrentam horrores sobrenaturais."
+
+REFERENCE           ZMUI_ASYLUM_LOC
+LANG_ENGLISH        "Sanatório Wittenau, Berlim"
+
+REFERENCE           ZMUI_ASYLUM_LOC_CAPS
+LANG_ENGLISH        "SANATÓRIO WITTENAU, BERLIM"
+
+REFERENCE           ZMUI_CLASSIC_ASYLUM
+LANG_ENGLISH        "Verrückt"
+
+REFERENCE           ZMUI_CLASSIC_ASYLUM_CAPS
+LANG_ENGLISH        "VERRÜCKT"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_ASYLUM
+LANG_ENGLISH        "Verrückt"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_ASYLUM_CAPS
+LANG_ENGLISH        "VERRÜCKT"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_ASYLUM_LOC_CAPS
+LANG_ENGLISH        "VERRÜCKT"
+
+REFERENCE           MPUI_ASYLUM
+LANG_ENGLISH        "Verrückt"
+
+REFERENCE           MPUI_ASYLUM_CAPS
+LANG_ENGLISH        "VERRÜCKT"
+
+REFERENCE           ZMUI_SUMPF
+LANG_ENGLISH        "Shi No Numa"
+
+REFERENCE           ZMUI_SUMPF_CAPS
+LANG_ENGLISH        "SHI NO NUMA"
+
+REFERENCE           ZMUI_SUMPF_DESC
+LANG_ENGLISH        "Explore o pântano pantanoso, utilize a tirolesa e a armadilha Flogger, e sobreviva aos ataques implacáveis dos Cães Demoníacos."
+
+REFERENCE           ZMUI_DESC_MAP_SUMPF
+LANG_ENGLISH        "O Pântano da Morte no Pacífico. Névoa densa, águas profundas e cabanas isoladas onde habitam os mortos e os ferozes cães do inferno."
+
+REFERENCE           ZMUI_SUMPF_LOC
+LANG_ENGLISH        "Nansei Shoto, Japão"
+
+REFERENCE           ZMUI_SUMPF_LOC_CAPS
+LANG_ENGLISH        "NANSEI SHOTO, JAPÃO"
+
+REFERENCE           ZMUI_CLASSIC_SUMPF
+LANG_ENGLISH        "Shi No Numa"
+
+REFERENCE           ZMUI_CLASSIC_SUMPF_CAPS
+LANG_ENGLISH        "SHI NO NUMA"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_SUMPF
+LANG_ENGLISH        "Shi No Numa"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_SUMPF_CAPS
+LANG_ENGLISH        "SHI NO NUMA"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_SUMPF_LOC_CAPS
+LANG_ENGLISH        "SHI NO NUMA"
+
+REFERENCE           MPUI_SUMPF
+LANG_ENGLISH        "Shi No Numa"
+
+REFERENCE           MPUI_SUMPF_CAPS
+LANG_ENGLISH        "SHI NO NUMA"
+
+REFERENCE           ZMUI_FACTORY
+LANG_ENGLISH        "Der Riese"
+
+REFERENCE           ZMUI_FACTORY_CAPS
+LANG_ENGLISH        "DER RIESE"
+
+REFERENCE           ZMUI_FACTORY_DESC
+LANG_ENGLISH        "Ligue os teletransportadores para desbloquear a lendária máquina Pack-a-Punch e aprimore seu arsenal para conter a horda de zumbis."
+
+REFERENCE           ZMUI_DESC_MAP_FACTORY
+LANG_ENGLISH        "A fábrica secreta do Grupo 935 perto de Breslau. O berço da Wunderwaffe DG-2, dos teletransportadores e da lendária máquina Pack-a-Punch."
+
+REFERENCE           ZMUI_FACTORY_LOC
+LANG_ENGLISH        "Breslau, Alemanha"
+
+REFERENCE           ZMUI_FACTORY_LOC_CAPS
+LANG_ENGLISH        "BRESLAU, ALEMANHA"
+
+REFERENCE           ZMUI_CLASSIC_FACTORY
+LANG_ENGLISH        "Der Riese"
+
+REFERENCE           ZMUI_CLASSIC_FACTORY_CAPS
+LANG_ENGLISH        "DER RIESE"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_FACTORY
+LANG_ENGLISH        "Der Riese"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_FACTORY_CAPS
+LANG_ENGLISH        "DER RIESE"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_FACTORY_LOC_CAPS
+LANG_ENGLISH        "DER RIESE"
+
+REFERENCE           MPUI_FACTORY
+LANG_ENGLISH        "Der Riese"
+
+REFERENCE           MPUI_FACTORY_CAPS
+LANG_ENGLISH        "DER RIESE"
+
+REFERENCE           ZMUI_THEATER
+LANG_ENGLISH        "Kino der Toten"
+
+REFERENCE           ZMUI_THEATER_CAPS
+LANG_ENGLISH        "KINO DER TOTEN"
+
+REFERENCE           ZMUI_DESC_MAP_THEATER
+LANG_ENGLISH        "Um cinema abandonado na Berlim dos anos 60. Rastejadores de Nova 6 descem pelas paredes enquanto a cortina do teatro se abre para o massacre."
+
+REFERENCE           ZMUI_THEATER_LOC
+LANG_ENGLISH        "Berlim, Alemanha"
+
+REFERENCE           ZMUI_THEATER_LOC_CAPS
+LANG_ENGLISH        "BERLIM, ALEMANHA"
+
+REFERENCE           ZMUI_CLASSIC_THEATER
+LANG_ENGLISH        "Kino der Toten"
+
+REFERENCE           ZMUI_CLASSIC_THEATER_CAPS
+LANG_ENGLISH        "KINO DER TOTEN"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_THEATER
+LANG_ENGLISH        "Kino der Toten"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_THEATER_CAPS
+LANG_ENGLISH        "KINO DER TOTEN"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_THEATER_LOC_CAPS
+LANG_ENGLISH        "KINO DER TOTEN"
+
+REFERENCE           MPUI_THEATER
+LANG_ENGLISH        "Kino der Toten"
+
+REFERENCE           MPUI_THEATER_CAPS
+LANG_ENGLISH        "KINO DER TOTEN"
+
+REFERENCE           ZMUI_PENTAGON
+LANG_ENGLISH        "Five"
+
+REFERENCE           ZMUI_PENTAGON_CAPS
+LANG_ENGLISH        "FIVE"
+
+REFERENCE           ZMUI_PENTAGON_DESC
+LANG_ENGLISH        "Defenda os corredores do Pentágono, desça pelos elevadores até as salas de guerra e recupere suas armas roubadas pelo Ladrão do Pentágono."
+
+REFERENCE           ZMUI_DESC_MAP_PENTAGON
+LANG_ENGLISH        "O Pentágono durante a Guerra Fria. JFK, Nixon, McNamara e Fidel Castro lutam contra mortos-vivos e o misterioso Ladrão do Pentágono."
+
+REFERENCE           ZMUI_PENTAGON_LOC
+LANG_ENGLISH        "O Pentágono, Washington D.C."
+
+REFERENCE           ZMUI_PENTAGON_LOC_CAPS
+LANG_ENGLISH        "O PENTÁGONO, WASHINGTON D.C."
+
+REFERENCE           ZMUI_CLASSIC_PENTAGON
+LANG_ENGLISH        "Five"
+
+REFERENCE           ZMUI_CLASSIC_PENTAGON_CAPS
+LANG_ENGLISH        "FIVE"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_PENTAGON
+LANG_ENGLISH        "Five"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_PENTAGON_CAPS
+LANG_ENGLISH        "FIVE"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_PENTAGON_LOC_CAPS
+LANG_ENGLISH        "FIVE"
+
+REFERENCE           MPUI_PENTAGON
+LANG_ENGLISH        "Five"
+
+REFERENCE           MPUI_PENTAGON_CAPS
+LANG_ENGLISH        "FIVE"
+
+REFERENCE           ZMUI_COSMODROME
+LANG_ENGLISH        "Ascension"
+
+REFERENCE           ZMUI_COSMODROME_CAPS
+LANG_ENGLISH        "ASCENSION"
+
+REFERENCE           ZMUI_COSMODROME_DESC
+LANG_ENGLISH        "Restaure a energia para trazer a cor de volta, defenda suas vantagens contra os Macacos Espaciais e lance foguetes pelo cosmódromo soviético."
+
+REFERENCE           ZMUI_DESC_MAP_COSMODROME
+LANG_ENGLISH        "Um cosmódromo soviético abandonado. Lançadores lunares, buracos negros do Dispositivo Gersh e macacos espaciais que atacam suas máquinas de vantagens."
+
+REFERENCE           ZMUI_COSMODROME_LOC
+LANG_ENGLISH        "Cosmódromo de Baikonur, URSS"
+
+REFERENCE           ZMUI_COSMODROME_LOC_CAPS
+LANG_ENGLISH        "COSMÓDROMO DE BAIKONUR, URSS"
+
+REFERENCE           ZMUI_CLASSIC_COSMODROME
+LANG_ENGLISH        "Ascension"
+
+REFERENCE           ZMUI_CLASSIC_COSMODROME_CAPS
+LANG_ENGLISH        "ASCENSION"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_COSMODROME
+LANG_ENGLISH        "Ascension"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_COSMODROME_CAPS
+LANG_ENGLISH        "ASCENSION"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_COSMODROME_LOC_CAPS
+LANG_ENGLISH        "ASCENSION"
+
+REFERENCE           MPUI_COSMODROME
+LANG_ENGLISH        "Ascension"
+
+REFERENCE           MPUI_COSMODROME_CAPS
+LANG_ENGLISH        "ASCENSION"
+
+REFERENCE           ZMUI_TEMPLE
+LANG_ENGLISH        "Shangri-La"
+
+REFERENCE           ZMUI_TEMPLE_CAPS
+LANG_ENGLISH        "SHANGRI-LA"
+
+REFERENCE           ZMUI_TEMPLE_DESC
+LANG_ENGLISH        "Enfrente os perigos das selvas ancestrais, utilize a arma de encolhimento 31-79 JGb215 e ative a passagem do tempo para desvendar os mistérios."
+
+REFERENCE           ZMUI_DESC_MAP_TEMPLE
+LANG_ENGLISH        "Um antigo templo esquecido no tempo. Geysers, armadilhas de estacas, zumbis em chamas e zumbis napalm em um paraíso traiçoeiro nos Himalaias."
+
+REFERENCE           ZMUI_TEMPLE_LOC
+LANG_ENGLISH        "Himalaias"
+
+REFERENCE           ZMUI_TEMPLE_LOC_CAPS
+LANG_ENGLISH        "HIMALAIAS"
+
+REFERENCE           ZMUI_CLASSIC_TEMPLE
+LANG_ENGLISH        "Shangri-La"
+
+REFERENCE           ZMUI_CLASSIC_TEMPLE_CAPS
+LANG_ENGLISH        "SHANGRI-LA"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_TEMPLE
+LANG_ENGLISH        "Shangri-La"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_TEMPLE_CAPS
+LANG_ENGLISH        "SHANGRI-LA"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_TEMPLE_LOC_CAPS
+LANG_ENGLISH        "SHANGRI-LA"
+
+REFERENCE           MPUI_TEMPLE
+LANG_ENGLISH        "Shangri-La"
+
+REFERENCE           MPUI_TEMPLE_CAPS
+LANG_ENGLISH        "SHANGRI-LA"
+
+REFERENCE           ZMUI_MOON
+LANG_ENGLISH        "Moon"
+
+REFERENCE           ZMUI_MOON_CAPS
+LANG_ENGLISH        "MOON"
+
+REFERENCE           ZMUI_MOON_DESC
+LANG_ENGLISH        "Equipe seu traje espacial P.E.S. para respirar na superfície lunar, use o dispositivo Hacker e prepare-se para o Grande Esquema de Edward Richtofen."
+
+REFERENCE           ZMUI_DESC_MAP_MOON
+LANG_ENGLISH        "A base lunar Griffin Station e a misteriosa Área 51. Baixa gravidade, falta de ar, o Dispositivo Quântico (QED) e a devastadora Wave Gun."
+
+REFERENCE           ZMUI_MOON_LOC
+LANG_ENGLISH        "Griffin Station, Lua"
+
+REFERENCE           ZMUI_MOON_LOC_CAPS
+LANG_ENGLISH        "GRIFFIN STATION, LUA"
+
+REFERENCE           ZMUI_CLASSIC_MOON
+LANG_ENGLISH        "Moon"
+
+REFERENCE           ZMUI_CLASSIC_MOON_CAPS
+LANG_ENGLISH        "MOON"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_MOON
+LANG_ENGLISH        "Moon"
+
+REFERENCE           ZMUI_ZCLASSIC_ZM_MOON_CAPS
+LANG_ENGLISH        "MOON"
+
+REFERENCE           ZMUI_ZCLASSIC_ZMUI_MOON_LOC_CAPS
+LANG_ENGLISH        "MOON"
+
+REFERENCE           MPUI_MOON
+LANG_ENGLISH        "Moon"
+
+REFERENCE           MPUI_MOON_CAPS
+LANG_ENGLISH        "MOON"
 
 ENDMARKER

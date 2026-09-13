@@ -133,7 +133,7 @@ test_the_powerup()
 	self endon("disconnected");
 	level endon("end_Game");
 	wait 10;
-	self iprintlnbold("^7Press ^1[{+smoke}] ^7to test the power up.");
+	self iprintlnbold("^7Pressione ^1[{+smoke}] ^7para testar o power-up.");
 	for(;;)
 	{
 		if(self secondaryoffhandbuttonpressed())
@@ -374,7 +374,7 @@ perk_hud_create( perk, custom, print )
             {
                 self iprintln("^9Tombstone");
                 wait 0.2;
-                self iprintln("This Perk saves players current loadout after player is downed");
+                self iprintln("Esta vantagem salva o equipamento do jogador após ele cair");
             }
             break;
         case "MULE":
@@ -393,7 +393,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Mule Kick");
 				wait 0.2;
-				self iprintln("This Perk enables additional primary weapon slot for player. ");
+				self iprintln("Esta vantagem concede um espaço adicional de arma primária para o jogador.");
 			}
             break;
         case "PHD_FLOPPER":
@@ -412,7 +412,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9PhD Flopper");
 				wait 0.2;
-				self iprintln("This Perk removes explosion and fall damage also player creates explosion when dive to prone.");
+				self iprintln("Esta vantagem elimina o dano de queda e explosões, e cria explosão ao mergulhar.");
 			}
             break;
         case "Ethereal_Razor":
@@ -425,7 +425,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Ethereal Razor");
 				wait 0.2;
-				self iprintln("This Perk deals extra damage when player using melee attacks and restores a small amount of health.");
+				self iprintln("Esta vantagem causa dano extra em ataques corpo a corpo e restaura vida.");
         	}
             break;
         case "Ammo_Regen":
@@ -439,7 +439,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Ammo Regen");
 				wait 0.2;
-				self iprintln("This Perk will slowly regenerades players ammonation and grenades.");
+				self iprintln("Esta vantagem regenera lentamente a munição e as granadas do jogador.");
 			}
             break;
         case "Dying_Wish":
@@ -452,9 +452,9 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Dying Wish");
 				wait 0.2;
-				self iprintln("This Perk allow player to go berserker mode for 9 seconds instead of laststand.");
+				self iprintln("Esta vantagem permite entrar em modo berserker por 9 segundos em vez de cair.");
 				wait 0.1;
-				self iprintln(" (cooldown 5mins and it's increased 30sec every time perk is used. - max 10mins) ");
+				self iprintln(" (recarga de 5min, aumenta 30s a cada uso - máx 10min) ");
 			}
             break;
         case "Downers_Delight":
@@ -467,7 +467,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Downer's Delight");
 				wait 0.2;
-				self iprintln("This Perk will increase players bleedout time by 10 seconds and current weapons is used in laststand.");
+				self iprintln("Esta vantagem aumenta o tempo de sangramento em 10 segundos e permite usar a arma atual no laststand.");
 			}
             break;
         case "Victorious_Tortoise":
@@ -479,7 +479,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Victorious Tortoise");
 				wait 0.2;
-				self iprintln("This Perk allows shield block damage from all directions when in use.");
+				self iprintln("Esta vantagem faz com que o escudo bloqueie dano de todas as direções quando empunhado.");
         	}
             break;
         case "ELECTRIC_CHERRY":
@@ -492,7 +492,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Electric Cherry");
 				wait 0.2;
-				self iprintln("This Perk creates an electric shockwave around the player whenever they reload.");
+				self iprintln("Esta vantagem cria uma onda de choque elétrica ao redor do jogador ao recarregar.");
         	}
             break;
         case "WIDOWS_WINE":
@@ -505,7 +505,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Widow's Wine");
 				wait 0.2;
-				self iprintln("This Perk damages zombies around the player when player is hit and grenades are upgraded.");
+				self iprintln("Esta vantagem causa dano aos zumbis ao redor ao ser atingido e aprimora granadas.");
         	}
             break;
         case "Burn_Heart":
@@ -518,7 +518,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Burn Heart");
 				wait 0.2;
-				self iprintln("This Perk removes lava damage. (add more abilitys)");
+				self iprintln("Esta vantagem elimina o dano de lava.");
 			}
             break;
         case "deadshot":
@@ -531,7 +531,7 @@ perk_hud_create( perk, custom, print )
 			{
 				self iprintln("^9Deadshot");
 				wait 0.2;
-				self iprintln("This Perk aims automatically enemys head instead of body.");
+				self iprintln("Esta vantagem mira automaticamente na cabeça dos inimigos.");
         	}
             break;
 
@@ -1032,7 +1032,7 @@ dying_wish_checker()
 
 dying_wish_effect()
 {
-    self iprintln("Dying Wish saved you!");
+    self iprintln("Desejo Mortal salvou você!");
     self enableInvulnerability();
     self.ignoreme = 1;
     self useServerVisionSet(1);

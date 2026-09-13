@@ -182,7 +182,7 @@ test_perks()
 	level endon("end_Game");
 	wait 10;
 	
-	self iprintlnbold("^7Press ^1[{+smoke}] ^7to give all custom perks");
+	self iprintlnbold("^7Pressione ^1[{+smoke}] ^7para obter todas as vantagens personalizadas");
 	for(;;)
 	{
 		if(self secondaryoffhandbuttonpressed() && !self.perkaholic_activated)
@@ -575,7 +575,7 @@ buy_system( perk, sound, name, cost, type, bottle)
 			{
                 if( distance( self.origin, player.origin ) <= 70 && !player hasperk(perk) && !player hascustomperk(perk))
                 {
-				    player thread SpawnHint( self.origin, 30, 30, "HINT_ACTIVATE", "Hold ^3&&1^7 for " + name + " [Cost: " + cost + "]" );
+				    player thread SpawnHint( self.origin, 30, 30, "HINT_ACTIVATE", "Segure ^3&&1^7 para " + name + " [Custo: " + cost + "]" );
                     if(player usebuttonpressed() && !player hasperk(perk) && !player hascustomperk(perk) && player.score >= cost && !player maps\mp\zombies\_zm_laststand::player_is_in_laststand())
                     {
                         player.machine_is_in_use = 1;
@@ -750,7 +750,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Downer's Delight");
 			wait 0.2;
-			self iprintln("This Perk will increase players bleedout time by 10 seconds and current weapons is used in laststand.");
+			self iprintln("Esta vantagem aumenta o tempo de sangramento em 10 segundos e permite usar a arma atual no laststand.");
 		}
 	}
 	if(perk == "MULE")
@@ -766,7 +766,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Mule Kick");
 			wait 0.2;
-			self iprintln("This Perk enables additional primary weapon slot for player. ");
+			self iprintln("Esta vantagem concede um espaço adicional de arma primária para o jogador.");
 		}
 	}
 	if(perk == "PHD_FLOPPER")
@@ -783,7 +783,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9PhD Flopper");
 			wait 0.2;
-			self iprintln("This Perk removes explosion and fall damage also player creates explosion when dive to prone.");
+			self iprintln("Esta vantagem elimina dano de queda e de explosões, e cria uma explosão ao mergulhar no chão.");
 		}
 	}
 	if(perk == "Victorious_Tortoise")
@@ -800,7 +800,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Victorious Tortoise");
 			wait 0.2;
-			self iprintln("This Perk allows shield block damage from all directions when in use.");
+			self iprintln("Esta vantagem faz com que o escudo bloqueie dano de todas as direções quando empunhado.");
 		}
 	}
 	if(perk == "ELECTRIC_CHERRY")
@@ -817,7 +817,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Electric Cherry");
 			wait 0.2;
-			self iprintln("This Perk creates an electric shockwave around the player whenever they reload.");
+			self iprintln("Esta vantagem cria uma onda de choque elétrica ao redor do jogador sempre que ele recarrega.");
 		}
 	}	
 	if(perk == "THUNDER_WALL")
@@ -834,7 +834,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Thunder Wall");
 			wait 0.2;
-			self iprintln("This Perk launches nearby zombies into the air when the player is hit.");
+			self iprintln("Esta vantagem lança zumbis próximos pelos ares quando o jogador é atingido.");
 		}
 	}
 	if(perk == "Executioners_Edge")
@@ -850,7 +850,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Executioner's Edge");
 			wait 0.2;
-			self iprintln("This perk gives melee attacks one shot kills and gives extra points.");
+			self iprintln("Esta vantagem torna os ataques corpo a corpo letais com um golpe e concede pontos extras.");
 		}
 	}
 	if(perk == "Ammo_Regen")
@@ -868,7 +868,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Ammo Regen");
 			wait 0.2;
-			self iprintln("This Perk will slowly regenerate the players ammunation and grenades.");			
+			self iprintln("Esta vantagem regenera lentamente a munição e as granadas do jogador.");			
 		}
 	}
 	if(perk == "Burn_Heart")
@@ -885,7 +885,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Burn Heart");
 			wait 0.2;
-			self iprintln("This Perk removes lava damage.");
+			self iprintln("Esta vantagem elimina o dano da lava.");
 		}
 	}
 	if(perk == "Dying_Wish")
@@ -902,9 +902,9 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Dying Wish");
 			wait 0.2;
-			self iprintln("This perk gives you a second chance if you die.");
+			self iprintln("Esta vantagem concede uma segunda chance se você morrer.");
 			wait 0.1;
-			self iprintln("( cooldown of 5 minutes )");
+			self iprintln("( tempo de recarga de 5 minutos )");
 		}
 	}
 
@@ -921,7 +921,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Widow's Wine");
 			wait 0.2;
-			self iprintln("This Perk damages zombies around the player when they are hit and slows zombies down.");
+			self iprintln("Esta vantagem causa dano aos zumbis ao redor quando o jogador é atingido e desacelera os zumbis.");
 		}
 	}
 
@@ -939,7 +939,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Rampage");
 			wait 0.2;
-			self iprintln("This Perk gives insta kills for 30 seconds upon killing a zombie (cooldown of 5 mins)");
+			self iprintln("Esta vantagem concede morte instantânea por 30 segundos ao eliminar um zumbi (tempo de recarga de 5 minutos)");
 		}
 	}
 	if (perk == "Bloodthirst")
@@ -955,7 +955,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Bloodthirst");
 			wait 0.2;
-			self iprintln("This Perk grants the player a small amount of health when killing a zombie");
+			self iprintln("Esta vantagem recupera uma pequena quantidade de vida ao eliminar um zumbi.");
 		}
 	}
 	if (perk == "Guarding_Strike")
@@ -973,7 +973,7 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Guarding Strike");
 			wait 0.2;
-			self iprintln("This perk grants invulnerability upon killing a zombie (cooldown of 5 minutes)");
+			self iprintln("Esta vantagem concede invulnerabilidade ao eliminar um zumbi (tempo de recarga de 5 minutos)");
 		}
 	}
 	if (perk == "Headshot_Mayhem")
@@ -991,8 +991,8 @@ drawshader_and_shadermove(perk, custom, print, bottle)
 		{
 			self iprintln("^9Headshot Mayhem");
 			wait 0.2;
-			self iprintln("This Perk has a chance to create an explosion upon a headshot kill as well as");
-			self iprintln("an additional 2x damage multiplier for headshots and extra points for headshot damage.");
+			self iprintln("Esta vantagem tem chance de criar uma explosão ao matar com tiro na cabeça, além de");
+			self iprintln("multiplicador de dano 2x para tiros na cabeça e pontos extras por dano na cabeça.");
 		}
 	}
 }
@@ -1507,13 +1507,13 @@ guarding_strike()
 		wait 600;
 		self.GS_on_cooldown = 0;
 		self waittill("GS_activation");
-		self iprintln("^2Guarding Strike Activated!");
+		self iprintln("^2Golpe Protetor Ativado!");
 		self enableInvulnerability();
 		self.GS_on = 1;
 		self.perk14back.alpha = 1;
         self.perk14front.alpha = 1;
 		wait 15;
-		self iprintln("^2Guarding Strike Shield Dissipated!"); 
+		self iprintln("^2Escudo do Golpe Protetor Dissipado!"); 
 		self disableInvulnerability();
 		
 	}
@@ -1534,11 +1534,11 @@ rampage_checker()
 		self.rampage_on_cooldown = 0;
 		self waittill("rampage_activation");
 		self.rampage = 1;
-		self iprintln("^1Rampage Ability Activated");
+		self iprintln("^1Habilidade Massacre Ativada");
 		self.perk12back.alpha = 1;
         self.perk12front.alpha = 1;
 		wait 30;
-		self iprintln("^1Rampage Effect Finished");
+		self iprintln("^1Efeito do Massacre Finalizado");
 	}
 }
 
@@ -1584,7 +1584,7 @@ dying_wish_checker()
 
 dying_wish_effect()
 {
-    self iprintln("Dying Wish saved you!");
+    self iprintln("Desejo Mortal salvou você!");
     self enableInvulnerability();
     self.ignoreme = 1;
     self useServerVisionSet(1);
