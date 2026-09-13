@@ -1,10 +1,10 @@
-# Call of Duty: Black Ops II - Tradução Completa PT-BR (Plutonium T6)
+# Call of Duty: Black Ops II + DLC5 - Tradução Completa PT-BR (Plutonium T6)
 
 ## 📌 Visão Geral
 
-Este repositório contém a tradução completa em **Português Brasileiro** para Call of Duty: Black Ops II no cliente **Plutonium T6**.
+Este repositório contém a tradução completa em **Português Brasileiro** para Call of Duty: Black Ops II e para a expansão **DLC5 (Zombies Declassified)** no cliente **Plutonium T6**.
 
-O Plutonium carrega os arquivos nativamente a partir da pasta **`raw`**, garantindo que a tradução seja aplicada **automaticamente ao abrir o jogo**, sem precisar ativar nenhum mod no menu de Mods.
+Inclui suporte completo aos mapas originais e aos 9 mapas clássicos da DLC5 (Nacht der Untoten, Verrückt, Shi No Numa, Der Riese, Kino der Toten, "Five", Ascension, Shangri-La e Moon), com interface, wonder weapons, scripts de compatibilidade e fastfiles localizados em português.
 
 ---
 

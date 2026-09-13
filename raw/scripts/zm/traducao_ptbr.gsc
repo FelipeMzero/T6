@@ -683,6 +683,88 @@ case "cymbal_monkey":
 return "Macaco de Prato";
 case "emp_grenade":
 return "Granada EMP";
+case "microwavegun":
+case "microwavegundw":
+return "Wave Gun";
+case "quantum_bomb":
+return "Dispositivo Quantico (QED)";
+case "gersh_device":
+case "zombie_nest":
+return "Dispositivo Gersh";
+case "spikemore":
+return "Spikemore";
+case "matryoshka_doll":
+case "zombie_matryoshka":
+return "Bonecas Matryoshka";
+case "tesla":
+case "tesla_gun":
+return "Wunderwaffe DG-2";
+case "shrink_ray":
+case "shrinkray":
+case "3179jgb215":
+return "31-79 JGb215";
+case "commando":
+return "Commando";
+case "ak47":
+return "AK-47";
+case "famas":
+return "FAMAS";
+case "aug":
+return "AUG";
+case "g11":
+return "G11";
+case "stakeout":
+return "Stakeout";
+case "spas12":
+return "SPAS-12";
+case "hs10":
+return "HS-10";
+case "dragunov":
+return "Dragunov";
+case "l96a1":
+return "L96A1";
+case "spectre":
+return "Spectre";
+case "pm63":
+return "PM63";
+case "mpl":
+return "MPL";
+case "m60":
+return "M60";
+case "hk21":
+return "HK21";
+case "china_lake":
+return "China Lake";
+case "m72_law":
+return "M72 LAW";
+case "kar98k":
+return "Kar98k";
+case "springfield":
+return "Springfield";
+case "mosin":
+return "Mosin-Nagant";
+case "arisaka":
+return "Arisaka";
+case "trenchgun":
+return "M1897 Trench Gun";
+case "doublebarrel":
+return "Espingarda de Cano Duplo";
+case "thompson":
+return "Thompson";
+case "type100":
+return "Type 100";
+case "stg44":
+return "STG-44";
+case "gewehr43":
+return "Gewehr 43";
+case "bar":
+return "BAR";
+case "mg42":
+return "MG42";
+case "browning":
+return "M1919 Browning";
+case "panzerschreck":
+return "Panzerschreck";
 }
 return toupper( base );
 }
@@ -706,7 +788,7 @@ wait 2;
 
 self iprintln( "^2Traducao PT-BR ^7ATIVA - ^5Bem-vindo, ^3" + self.name );
 self iprintln( "^7Menu, HUD, Portas, Perks, Armas e muito mais traduzidos!" );
-self iprintln( "^2Mod: ^7Tranzit Reimagined + Custom Perks + PT-BR Completo" );
+self iprintln( "^2Suporte Completo: ^7BO2 Base + DLC5 (Zombies Declassified)" );
 }
 
 ptbr_observar_abatimento()

@@ -1,16 +1,27 @@
-# T6 - Tradução PT-BR Completa para Call of Duty: Black Ops II (Plutonium)
+# T6 - Tradução PT-BR Completa para Call of Duty: Black Ops II + DLC5 (Plutonium)
 
-Tradução completa em Português Brasileiro para Call of Duty: Black Ops II via Plutonium T6 (Zombies, Multiplayer e Menus) + Scripts Customizados.
+Tradução completa em Português Brasileiro para Call of Duty: Black Ops II via Plutonium T6 (Zombies, Multiplayer, Menus e Expansão DLC5 - Zombies Declassified) + Scripts Customizados.
 
-> 🚀 **Carregamento Automático**: O jogo carrega a tradução automaticamente direto da pasta `raw`, sem necessidade de usar ou carregar a pasta `mods`.
+> 🚀 **Carregamento Automático**: O jogo carrega a tradução e customizações automaticamente direto da pasta `%localappdata%\Plutonium\storage\t6\`.
 
 ---
 
 ## 🎯 Conteúdo Traduzido
 
-- **Modo Zombies** — Transit, Buried, Die Rise, Nuketown, Mob of the Dead (Prison), Origins (Tomb), Highrise
+- **Modo Zombies (Base BO2)** — Tranzit, Buried, Die Rise, Nuketown, Mob of the Dead (Prison), Origins (Tomb)
+- **Modo Zombies (Expansão DLC5 - Zombies Declassified)**:
+  - Nacht der Untoten (`zm_prototype`)
+  - Verrückt (`zm_asylum`)
+  - Shi No Numa (`zm_sumpf`)
+  - Der Riese (`zm_factory`)
+  - Kino der Toten (`zm_theater`)
+  - "Five" (`zm_pentagon`)
+  - Ascension (`zm_cosmodrome`)
+  - Shangri-La (`zm_temple`)
+  - Moon (`zm_moon`)
 - **Modo Multiplayer** — Todos os mapas e modos de jogo
-- **Menus e Interface** — Placar, Vantagens (Perks), Anexos de Armas, Séries de Pontuação e Configurações
+- **Menus e Interface** — Placar (Scoreboard com suporte a ícones de facção da DLC5), Menus LUI (`mainlobby.lua`), Vantagens (Perks), Anexos de Armas, Séries de Pontuação e Configurações
+- **Wonder Weapons e Armas Clássicas da DLC5 Traduzidas** — Wave Gun / Zap Guns, Dispositivo Gersh, QED, Wunderwaffe DG-2, 31-79 JGb215, Thundergun, Winter's Howl, Spikemore, Bonecas Matryoshka, etc.
 - **Nomenclaturas Originais e Ajustadas** — Armas, anexos e dificuldades dos bots (Recruta, Regular, Casca Grossa, Veterano)
 
 ---

@@ -2,6 +2,11 @@
 *.iwd
 *.ff
 !mods/**/mod.ff
+!mods/**/mod_load.ff
+!usermaps/**/br_*.ff
+!usermaps/**/bp_*.ff
+!usermaps/**/en_*.ff
+*.ipak
 *.log
 *.cache
 
